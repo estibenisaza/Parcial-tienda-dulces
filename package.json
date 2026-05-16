@@ -1,0 +1,13 @@
+{
+  "name": "parcial_tienda_dulces",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=.env --watch app.js"
+  },
+  "dependencies": {
+    "dotenv": "^17",
+    "express": "^5",
+    "mongoose": "^8.24.0"
+  }
+}
